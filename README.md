@@ -22,6 +22,7 @@ This project provides common functionality for CDS services to be consumed with 
   - [Redis Client](#redis-client)
   - [Local HTML5 Repository](#local-html5-repository)
   - [CDM Builder](#cdm-builder)
+  - [CDS Indexer](#cds-indexer)
 - [Support, Feedback, Contributing](#support-feedback-contributing)
 - [Code of Conduct](#code-of-conduct)
 - [Licensing](#licensing)
@@ -463,6 +464,33 @@ The generated CDM is (per default) generated at `app/cdm.json`.
 
 - `-f, --force`: Overwrite existing CDM file. Default is `false`
 - `-t, --target`: Specify target path for generated CDM file. Default is `app/cdm.json`
+
+## CDS Indexer
+
+The CDS Indexer generates `index.cds` files in CDS model folders (recursively), so that each folder includes all
+contained `.cds` files and sub-folders via `using from` statements. This keeps `index.cds` files consistent with the
+file system, e.g. just in time before running `cds build`:
+
+- Index CDS: `cds-indexer` (shortcut: `cdsi`)
+
+```json
+{
+  "scripts": {
+    "build": "cds-indexer && cds build --production"
+  }
+}
+```
+
+### Options:
+
+- `[roots...]`: Root folders to index. Default is derived from model paths of `cds.env.build.tasks`, or from `cds.env.roots` otherwise
+
+### Behavior:
+
+- A folder `index.cds` is written, if the folder contains `.cds` files (directly or in sub-folders)
+- Stale `index.cds` files in folders not containing `.cds` files anymore are removed
+- Folders containing a `.cdsindexerignore` file are skipped (e.g. `touch db/untested/.cdsindexerignore`)
+- Folders `node_modules`, `gen` and hidden folders (starting with `.`) are skipped
 
 ## Support, Feedback, Contributing
 

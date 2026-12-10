@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## Version 0.5.6 - 2026-xx-xx
 
+### Added
+
+- CDS Indexer
+
 ### Fixed
 
 - CDM Builder fixes
