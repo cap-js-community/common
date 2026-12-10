@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Fixed
 
 - CDM Builder fixes
+- Maintain peer dependency (CDS 9, Node 20)
 
 ## Version 0.5.5 - 2026-10-22
 
