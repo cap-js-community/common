@@ -39,9 +39,7 @@ exports[`CDM Builder > Build 1`] = `
             },
             "sap.integration": {
               "urlTemplateId": "common-urltemplate-home",
-              "urlTemplateParams": {
-                "path": "",
-              },
+              "urlTemplateParams": {},
             },
             "sap.ui": {
               "icons": {
@@ -110,7 +108,6 @@ exports[`CDM Builder > Build 1`] = `
                 "urlTemplateId": "common-urltemplate",
                 "urlTemplateParams": {
                   "action": "display",
-                  "path": "",
                   "semanticObject": "Test",
                 },
               },
@@ -349,10 +346,9 @@ exports[`CDM Builder > Build 1`] = `
             "mergeWith": "/urlTemplates/urltemplate.base",
             "names": {
               "intentParameters": "{*}",
-              "path": "{./sap.integration/urlTemplateParams/path}",
             },
           },
-          "urlTemplate": "{+_baseUrl}{+path}#Shell-home{?intentParameters*}",
+          "urlTemplate": "{+_baseUrl}#Shell-home{?intentParameters*}",
         },
         "texts": [
           {
@@ -381,11 +377,10 @@ exports[`CDM Builder > Build 1`] = `
             "names": {
               "action": "{./sap.integration/urlTemplateParams/action}",
               "intentParameters": "{*}",
-              "path": "{./sap.integration/urlTemplateParams/path}",
               "semanticObject": "{./sap.integration/urlTemplateParams/semanticObject}",
             },
           },
-          "urlTemplate": "{+_baseUrl}{+path}#{+semanticObject}-{+action}{?intentParameters*}",
+          "urlTemplate": "{+_baseUrl}#{+semanticObject}-{+action}{?intentParameters*}",
         },
         "texts": [
           {

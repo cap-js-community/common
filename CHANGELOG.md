@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Fixed
 
-- tbd
+- Remove unused `path` parameter in CDM
 
 ## Version 0.5.6 - 2026-12-10
 

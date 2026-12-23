@@ -167,10 +167,7 @@
               }
             },
             "sap.integration": {
-              "urlTemplateId": "common-urltemplate.home",
-              "urlTemplateParams": {
-                "path": ""
-              }
+              "urlTemplateId": "common-urltemplate.home"
             },
             "sap.ui": {
               "icons": {
@@ -236,10 +233,7 @@
             "sap.integrations": [
               {
                 "navMode": "explace",
-                "urlTemplateId": "common-urltemplate",
-                "urlTemplateParams": {
-                  "path": ""
-                }
+                "urlTemplateId": "common-urltemplate"
               }
             ],
             "sap.ui": {
@@ -291,11 +285,10 @@
           "title": "{{title}}"
         },
         "payload": {
-          "urlTemplate": "{+_baseUrl}{+path}#Shell-home{?intentParameters*}",
+          "urlTemplate": "{+_baseUrl}#Shell-home{?intentParameters*}",
           "parameters": {
             "mergeWith": "/urlTemplates/urltemplate.base/payload/parameters/names",
             "names": {
-              "path": "{./sap.integration/urlTemplateParams/path}",
               "intentParameters": "{*}"
             }
           },
@@ -322,11 +315,10 @@
           "title": "{{title}}"
         },
         "payload": {
-          "urlTemplate": "{+_baseUrl}{+path}#{+semanticObject}-{+action}{?intentParameters*}",
+          "urlTemplate": "{+_baseUrl}#{+semanticObject}-{+action}{?intentParameters*}",
           "parameters": {
             "mergeWith": "/urlTemplates/urltemplate.base/payload/parameters/names",
             "names": {
-              "path": "{./sap.integration/urlTemplateParams/path}",
               "intentParameters": "{*}"
             }
           },

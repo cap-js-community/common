@@ -228,7 +228,7 @@ class CDMBuilder {
           },
           "sap.integration": {
             urlTemplateId: `${this.namespace}-urltemplate-home`,
-            urlTemplateParams: { path: "" },
+            urlTemplateParams: {},
           },
           "sap.ui": {
             icons: { icon: this.icon },
@@ -276,7 +276,6 @@ class CDMBuilder {
                 navMode: "explace",
                 urlTemplateId: `${this.namespace}-urltemplate`,
                 urlTemplateParams: {
-                  path: "",
                   semanticObject: app.defaultNavigation?.semanticObject,
                   action: app.defaultNavigation?.action,
                 },
@@ -307,17 +306,15 @@ class CDMBuilder {
     const templates = [
       {
         id: `${this.namespace}-urltemplate-home`,
-        template: "{+_baseUrl}{+path}#Shell-home{?intentParameters*}",
+        template: "{+_baseUrl}#Shell-home{?intentParameters*}",
         names: {
-          path: "{./sap.integration/urlTemplateParams/path}",
           intentParameters: "{*}",
         },
       },
       {
         id: `${this.namespace}-urltemplate`,
-        template: "{+_baseUrl}{+path}#{+semanticObject}-{+action}{?intentParameters*}",
+        template: "{+_baseUrl}#{+semanticObject}-{+action}{?intentParameters*}",
         names: {
-          path: "{./sap.integration/urlTemplateParams/path}",
           semanticObject: "{./sap.integration/urlTemplateParams/semanticObject}",
           action: "{./sap.integration/urlTemplateParams/action}",
           intentParameters: "{*}",
